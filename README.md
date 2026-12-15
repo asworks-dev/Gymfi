@@ -89,6 +89,8 @@ Get an APK from the **Releases** page of this repository.
 - `app-arm64-v8a-release.apk` — most modern Android phones (recommended).
 - `app-armeabi-v7a-release.apk` — older 32-bit phones.
 - `app-x86_64-release.apk` — Android emulators and x86_64 devices.
+- `GymFi-v1.2.2-selfhost.zip` — built web app with self-hosting notes for
+  local testing and self-hosting.
 - If only `app-release.apk` is attached, it works on all of them.
 
 Android 7.0 (API 24) or newer is required.
@@ -119,6 +121,21 @@ node tools/no-bundled-keys.mjs
 node tools/catalog-check.mjs
 ```
 
+## Self-host the web build
+
+Release `v1.2.2` includes `GymFi-v1.2.2-selfhost.zip`: the built web app with
+`LICENSE`, `NOTICE`, `ADDITIONAL_TERMS.md`, `CREDITS.md` and `SELF-HOST.md`.
+
+```shell
+unzip GymFi-v1.2.2-selfhost.zip
+cd GymFi-v1.2.2-selfhost/web
+python -m http.server 8080
+```
+
+Then open http://localhost:8080. To host it online, upload the files in `web/`
+to any static web host. The web build keeps your data in the browser's local
+storage for that site. It has no bundled API keys.
+
 ## API keys
 
 GymFi has no built-in API keys. Add your own in **Settings → API keys**:
@@ -143,8 +160,9 @@ GymFi combines two projects:
   log, strength ranks, progress stats, AI assistant, backup and more.
   Copyright (C) 2026 GymFi contributors. Licensed under **GPL-3.0-only**.
 - **GymMane by InlitX** (https://github.com/InlitX/GymMane) — exercise library,
-  exercise illustrations, body drawings and parts of the workout flow.
-  Copyright (C) 2026 InlitX. Licensed under **GPL-3.0-only** with an
+  exercise illustrations, body drawings, parts of the workout flow, and the
+  home and progress pages adapted for GymFi's Consistency page and progress
+  views. Copyright (C) 2026 InlitX. Licensed under **GPL-3.0-only** with an
   additional attribution term.
 
 GymFi is free software: you can redistribute it and/or modify it under the

@@ -28,7 +28,10 @@ the body drawings (`lib/data/body_svg.dart`, `lib/data/body_svg_female.dart`,
 `lib/data/body_art.dart`), the body map and exercise animation widgets
 (`lib/widgets/body_map.dart`, `lib/widgets/exercise_art.dart`,
 `lib/widgets/rank_body_map.dart`), and `assets/img/runner.png`. Much of the
-workout flow and screen design follows GymMane.
+workout flow and screen design follows GymMane. In particular, the Consistency
+page (`lib/screens/consistency_screen.dart`) is modelled on GymMane 2.7.0's
+home page, and the progress/activity screen (`lib/screens/activity_screen.dart`)
+adapts GymMane 2.7.0's progress page, restyled in GymFi's palette.
 
 ## Exercise illustrations
 

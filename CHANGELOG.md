@@ -20,7 +20,9 @@ First public release of GymFi.
 - Merge or replace restore with undo, plus old JSON backup import.
 - Light, dark and system themes.
 - About screen with credits for the original GymFi app and GymMane by InlitX,
-  license notices and a compact open-source licenses button.
+  a note that the Consistency page and progress views are adapted from
+  GymMane 2.7.0, license notices and a compact open-source licenses button.
+- Self-host web build: `GymFi-v1.2.2-selfhost.zip` in the release assets.
 
 ### License
 - Released under GNU GPL-3.0-only. GymFi combines the original GymFi app with

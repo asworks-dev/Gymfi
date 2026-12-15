@@ -81,12 +81,14 @@ class AboutScreen extends StatelessWidget {
                         const SizedBox(height: 10),
                         const _CreditCard(
                           icon: Icons.fitness_center_rounded,
-                          tag: 'Exercise library & flow',
+                          tag: 'Exercise library & pages',
                           title: 'GymMane by InlitX',
                           body:
                               'GymFi uses GymMane 2.7.0\'s exercise library, '
                               'exercise illustrations, body drawings and '
-                              'workout flow.',
+                              'workout flow. The Consistency page and progress '
+                              'views are adapted from GymMane 2.7.0\'s home and '
+                              'progress pages.',
                           footer:
                               'Based on GymMane by InlitX\n'
                               'Copyright (C) 2026 InlitX\n'

@@ -1,6 +1,7 @@
 # The Gradle wrapper (gradlew, gradlew.bat, gradle-wrapper.jar) is tracked so
 # the project builds from a fresh clone.
 /.gradle
+/.kotlin/
 /captures/
 /local.properties
 GeneratedPluginRegistrant.java

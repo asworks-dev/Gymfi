@@ -19,7 +19,9 @@ First public release of GymFi.
   checksums, and an option to export with or without images.
 - Merge or replace restore with undo, plus old JSON backup import.
 - Light, dark and system themes.
-- About screen with credits, license notices and third-party licenses.
+- About screen with credits for the original GymFi app and GymMane by InlitX,
+  license notices and a compact open-source licenses button.
 
 ### License
-- Released under GNU GPL-3.0-only, based on GymMane by InlitX.
+- Released under GNU GPL-3.0-only. GymFi combines the original GymFi app with
+  GymMane by InlitX. Based on GymMane by InlitX.

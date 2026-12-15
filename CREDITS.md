@@ -1,8 +1,21 @@
 # Credits
 
+## GymFi
+
+GymFi is the original GymFi app, now combined with GymMane by InlitX.
+
+- GymFi: https://github.com/mobstriker/Gymfi
+- Original GymFi app and Flutter code: Copyright (C) 2026 GymFi contributors
+- License: GNU GPL-3.0-only (see [LICENSE](LICENSE))
+
+The original GymFi app provides the food diary, training log, strength ranks,
+progress stats, reports, AI assistant, backup and restore, and the Flutter
+app structure. Its own code and design are licensed under GPL-3.0-only.
+
 ## GymMane
 
-GymFi is based on GymMane by InlitX.
+GymFi combines the original GymFi app with GymMane by InlitX.
+**Based on GymMane by InlitX**
 
 - GymMane: https://github.com/InlitX/GymMane
 - Copyright (C) 2026 InlitX

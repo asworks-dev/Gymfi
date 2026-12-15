@@ -1,12 +1,16 @@
 GymFi
+Original GymFi app and Flutter code
 Copyright (C) 2026 GymFi contributors
+Licensed under the GNU General Public License version 3 only (GPL-3.0-only).
 
-This app is based on GymMane by InlitX.
+GymFi combines the original GymFi app with GymMane by InlitX.
 GymMane: https://github.com/InlitX/GymMane
 Copyright (C) 2026 InlitX
 GymMane is licensed under the GNU General Public License version 3 only
 (GPL-3.0-only), together with the additional attribution term in
 ADDITIONAL_TERMS.md.
+
+Based on GymMane by InlitX
 
 GymFi is free software: you can redistribute it and/or modify it under the
 terms of the GNU General Public License version 3 only as published by the

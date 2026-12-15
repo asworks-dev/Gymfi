@@ -7,13 +7,14 @@
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-app-02569B.svg?logo=flutter&logoColor=white" />
     <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84.svg?logo=android&logoColor=white" />
   </p>
-  <p><strong>Based on GymMane by InlitX</strong></p>
+  <p><strong>Original GymFi app + GymMane by InlitX</strong><br />
+  <sub>Based on GymMane by InlitX</sub></p>
 </div>
 
-GymFi combines a food diary and a gym log in one app. Track meals and macros,
-build a weekly training plan, log sets, see strength ranks, keep progress
-photos and back everything up in one ZIP file. Your data stays on your device.
-There are no accounts, ads or analytics.
+GymFi combines the original GymFi app with GymMane's training tools. Track
+meals and macros, build a weekly training plan, log sets, see strength ranks,
+keep progress photos and back everything up in one ZIP file. Your data stays
+on your device. There are no accounts, ads or analytics.
 
 ## Screenshots
 
@@ -136,9 +137,15 @@ encrypted.
 
 ## Credits and license
 
-GymFi is **based on GymMane by InlitX** (https://github.com/InlitX/GymMane).
-It reuses GymMane's exercise library, exercise illustrations, body drawings
-and parts of its workout flow.
+GymFi combines two projects:
+
+- **GymFi** — the original GymFi app and Flutter code: food diary, training
+  log, strength ranks, progress stats, AI assistant, backup and more.
+  Copyright (C) 2026 GymFi contributors. Licensed under **GPL-3.0-only**.
+- **GymMane by InlitX** (https://github.com/InlitX/GymMane) — exercise library,
+  exercise illustrations, body drawings and parts of the workout flow.
+  Copyright (C) 2026 InlitX. Licensed under **GPL-3.0-only** with an
+  additional attribution term.
 
 GymFi is free software: you can redistribute it and/or modify it under the
 terms of the **GNU General Public License version 3 only (GPL-3.0-only)**.
@@ -147,7 +154,8 @@ It comes with no warranty. The full license text is in [LICENSE](LICENSE).
 GymMane adds one attribution term under section 7(b) of the GPL: any work
 based on it must keep the notice **“Based on GymMane by InlitX”** in its legal
 notices. GymFi shows this notice in the app under **Settings → About** and in
-[NOTICE](NOTICE). The original additional terms are in
+[NOTICE](NOTICE), together with the copyright and license of the original
+GymFi app. The original additional terms are in
 [ADDITIONAL_TERMS.md](ADDITIONAL_TERMS.md).
 
 Other credits:

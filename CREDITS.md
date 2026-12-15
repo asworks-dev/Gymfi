@@ -4,7 +4,7 @@
 
 GymFi is the original GymFi app, now combined with GymMane by InlitX.
 
-- GymFi: https://github.com/mobstriker/Gymfi
+- GymFi: https://github.com/asworks-dev/Gymfi
 - Original GymFi app and Flutter code: Copyright (C) 2026 GymFi contributors
 - License: GNU GPL-3.0-only (see [LICENSE](LICENSE))
 

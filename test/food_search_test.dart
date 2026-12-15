@@ -29,9 +29,13 @@ class _TimedClient extends http.BaseClient {
     this.offName = 'Apple',
     this.spoonName = 'Apple juice',
     this.failNext = 0,
+    this.gates = const <String, Completer<void>>{},
   });
 
   final Map<String, Duration> delays;
+
+  /// Hosts whose answer waits for a test-held gate instead of a timer.
+  final Map<String, Completer<void>> gates;
   final String usdaName;
   final String offName;
   final String spoonName;
@@ -42,7 +46,12 @@ class _TimedClient extends http.BaseClient {
   Future<http.StreamedResponse> send(http.BaseRequest request) async {
     final String host = request.url.host;
     calls[host] = (calls[host] ?? 0) + 1;
-    await Future<void>.delayed(delays[host] ?? const Duration(milliseconds: 1));
+    final Completer<void>? gate = gates[host];
+    if (gate != null) {
+      await gate.future;
+    } else {
+      await Future<void>.delayed(delays[host] ?? const Duration(milliseconds: 1));
+    }
     if (failNext > 0) {
       failNext--;
       return http.StreamedResponse(
@@ -130,23 +139,31 @@ void main() {
   });
 
   test('a slow source does not hold back the first rows', () async {
-    final _TimedClient client = _TimedClient(<String, Duration>{
-      'nal.usda.gov': const Duration(milliseconds: 5),
-      'search.openfoodfacts.org': const Duration(milliseconds: 200),
-      'api.spoonacular.com': const Duration(milliseconds: 800),
-    });
+    // Slow sources stay open until the test releases them, so this never
+    // depends on machine timer speed.
+    final Completer<void> offGate = Completer<void>();
+    final Completer<void> spoonGate = Completer<void>();
+    final _TimedClient client = _TimedClient(
+      const <String, Duration>{},
+      gates: <String, Completer<void>>{
+        'search.openfoodfacts.org': offGate,
+        'api.spoonacular.com': spoonGate,
+      },
+    );
     final FoodService service = FoodService(client: client);
-    final Stopwatch watch = Stopwatch()..start();
     final List<FoodSearchReport> events = <FoodSearchReport>[];
-    final List<int> at = <int>[];
 
     await for (final FoodSearchReport report in service.searchStream('apple')) {
       events.add(report);
-      at.add(watch.elapsedMilliseconds);
+      if (events.length == 1) {
+        // The first rows are here while both slower sources are still open.
+        offGate.complete();
+      } else if (events.length == 2) {
+        spoonGate.complete();
+      }
     }
 
     expect(events.length, 3);
-    expect(at.first, lessThan(150));
     expect(events.first.results, isNotEmpty);
     expect(events.first.results.first.name, 'Apple');
     expect(

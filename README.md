@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.png" alt="GymFi icon" width="96" />
+  <img src="docs/screenshots/gymfi-hero.png" alt="GymFi hero banner with the Consistency, Train, Fuel, Ranks and Progress screens" width="100%" />
   <h1>GymFi</h1>
   <p><strong>Offline-first nutrition and training tracker for Android.</strong></p>
   <p>
@@ -7,8 +7,8 @@
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-app-02569B.svg?logo=flutter&logoColor=white" />
     <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84.svg?logo=android&logoColor=white" />
   </p>
-  <p><strong>Original GymFi app + GymMane by InlitX</strong><br />
-  <sub>Based on GymMane by InlitX</sub></p>
+  <p><strong>Built by the GymFi project</strong><br />
+  <sub>Free and open source. Your data stays yours.</sub></p>
 </div>
 
 GymFi combines the original GymFi app with GymMane's training tools. Track
@@ -20,11 +20,11 @@ on your device. There are no accounts, ads or analytics.
 
 | Fuel | Train | Ranks |
 | --- | --- | --- |
-| <img src="docs/screenshots/fuel.png" alt="Fuel page" width="240" /> | <img src="docs/screenshots/train.png" alt="Train page" width="240" /> | <img src="docs/screenshots/ranks.png" alt="Ranks page" width="240" /> |
+| <img src="docs/screenshots/fuel.png" alt="Fuel page: calories, protein, carbs, fats, sodium, bodyweight and quick food search" width="240" /> | <img src="docs/screenshots/train.png" alt="Train page: weekly split, today's workout and exercise list" width="240" /> | <img src="docs/screenshots/ranks.png" alt="Ranks page: front and back body map with overall strength rank" width="240" /> |
 
-| Progress | AI assistant | Backup |
+| Consistency | Progress | Private |
 | --- | --- | --- |
-| <img src="docs/screenshots/progress.png" alt="Progress page" width="240" /> | <img src="docs/screenshots/ai.png" alt="AI chat" width="240" /> | <img src="docs/screenshots/backup.png" alt="Export backup sheet" width="240" /> |
+| <img src="docs/screenshots/consistency.png" alt="Consistency page: today's focus, week strip, weekly numbers and activity grid" width="240" /> | <img src="docs/screenshots/progress.png" alt="Progress page: volume, body weight, activity heatmap, session totals and muscle map" width="240" /> | <img src="docs/screenshots/private.png" alt="Export backup sheet with image and API key choices" width="240" /> |
 
 ## Features
 
@@ -38,9 +38,22 @@ on your device. There are no accounts, ads or analytics.
 - Optional AI assistant that can log food, look up items and build recipes.
 
 ### Consistency
-- Day marks for trained, rest, sick, travel, injury and skipped days.
-- Activity grid, streak, weekly goal and closed-day summaries.
-- Weekly routine with split days and automatic rest days.
+- **Today's focus**: one card picks your training day from your split or weekly
+  routine and starts the workout in one tap. When a session is logged, the
+  card flips to logged for today.
+- **This week**: a week strip shows each day; weekly volume, sets, new PRs and
+  days trained sit beside your weekly goal ring.
+- **Activity grid**: 12 months of day squares coloured by sets logged or a
+  trained mark. Tap any day to mark it trained, skipped, sick, travel, injury
+  or rest, and pick a green, blue or gray heat tone.
+- **Streak and Progress page**: the streak pill and **See all** open the
+  Progress page. It holds 30-day volume, body weight, the 12-month activity
+  grid, sessions, sets, estimated time, total weight lifted, and a front and
+  back muscle map for the last week or 30 days with sets per muscle against
+  your target.
+- **Weekly routine**: put split days on each weekday, with automatic rest days.
+  Consistency and Train read the same routine, so today's focus matches the
+  day Train opens.
 
 ### Train
 - 500+ exercises with two-frame animated guides, instructions and muscle
@@ -52,15 +65,47 @@ on your device. There are no accounts, ads or analytics.
 - Favourite exercises for quick access.
 
 ### Ranks
-- Strength standards by bodyweight and lift, with tier medals from Untrained
-  to Olympian.
-- Add manual PRs outside a workout.
-- Body map that highlights what you train.
+- **11 muscle groups**: chest, back, shoulders, biceps, triceps, forearms,
+  abdomen, quads, hamstrings, glutes and calves each carry their own rank.
+- **One index**: every rank comes from your best set in training or a manual
+  PR. Estimated 1RM (reps capped at 10) is compared with a strong lifter of
+  your sex, age, height and weight. 100 is the Proficient reference point.
+- **Eight tiers**: Untrained, Novice, Intermediate, Proficient, Advanced,
+  Elite, World Class and Olympian, each with three sub-levels (III, II, I).
+  The tier ladder opens a guide that explains every band.
+- **Body map**: front and back drawings coloured by tier. Tap a muscle to see
+  its rank, the best set behind it, PRs, the next target weight for your usual
+  reps, and exercises that train it. The overall plaque shows your next tier,
+  progress, muscles ranked and average index.
+- **Manual PRs**: log a PR outside a workout. Ranked lifts move the muscle
+  rank; any other exercise is kept in that muscle's history.
+- **Rank-up banner and share card**: a new rank triggers a medal banner, and
+  the rank card can be saved as a PNG image.
 
 ### Stats
-- Weight trend, weigh-ins and a progress photo gallery with notes.
-- Volume, sets, personal records and consistency numbers.
-- History by month, reports (PDF, CSV, Markdown) and share cards.
+The Stats tab is titled **Progress** inside the app and keeps the long view of
+your body and training:
+- **Goal card**: choose Lose fat, Maintain, Build muscle or Recomposition. Each
+  goal change starts a new goal phase, so the big number shows the change
+  since the current phase started. With more than one phase, the card also
+  shows the phase position and your all-time change.
+- **Weight trend**: 1M, 3M, 1Y and All ranges, goal phase marks, and a tap on a
+  point opens that day's detail. Log one weigh-in per day; adding again
+  replaces today's.
+- **Progress photos**: search by date, add photos from the device, browse a
+  photo strip with dates, open a gallery grouped by month (three across), and
+  view a full-screen album with swipe or arrows, a note per photo and remove.
+- **History month by month**: calendar, workouts, volume, estimated time,
+  every session with its exercises and sets, and closed-day nutrition
+  summaries.
+- **Progress share card**: save your weight trend as a PNG, alone or with the
+  first and latest progress photos.
+- **Reports**: Summary, Training, Nutrition or Everything, for 7, 30, 90 days
+  or a custom range. Export as PDF, copy as Markdown or save as CSV.
+- **More share cards**: streak, muscles worked, strength rank and nutrition
+  history.
+- **Progress page**: open it from **See all** or the streak pill on
+  Consistency for the combined consistency, volume and muscles view.
 
 ### Backup and restore
 - One ZIP file: `backup.json` with the vault, a `media/` folder with your
@@ -70,8 +115,9 @@ on your device. There are no accounts, ads or analytics.
   file that keeps dates and notes.
 - Restore can merge two vaults or replace the current one, with an undo copy.
 - Old JSON backups still import.
-- API keys are left out unless you explicitly add a plain-text `.env` file to
-  the ZIP.
+- API keys are left out unless you choose **With API keys**. They are then
+  added as a plain-text `.env` file inside the ZIP, after a warning, and a
+  restore asks before putting them back.
 
 ### Privacy
 - The vault, photos and chats live on your device.
@@ -84,7 +130,7 @@ on your device. There are no accounts, ads or analytics.
 
 ## Download
 
-Get an APK from the **Releases** page of this repository.
+Get an APK from the [Releases page](https://github.com/asworks-dev/Gymfi/releases/latest).
 
 - `app-arm64-v8a-release.apk` — most modern Android phones (recommended).
 - `app-armeabi-v7a-release.apk` — older 32-bit phones.
@@ -125,6 +171,7 @@ node tools/catalog-check.mjs
 
 Release `v1.2.2` includes `GymFi-v1.2.2-selfhost.zip`: the built web app with
 `LICENSE`, `NOTICE`, `ADDITIONAL_TERMS.md`, `CREDITS.md` and `SELF-HOST.md`.
+The same guide is in [SELF-HOST.md](SELF-HOST.md).
 
 ```shell
 unzip GymFi-v1.2.2-selfhost.zip
@@ -154,16 +201,16 @@ encrypted.
 
 ## Credits and license
 
-GymFi combines two projects:
+GymFi is the original GymFi app, extended with parts of GymMane by InlitX:
 
-- **GymFi** — the original GymFi app and Flutter code: food diary, training
-  log, strength ranks, progress stats, AI assistant, backup and more.
+- **Original GymFi app and Flutter code** — food diary, training log,
+  strength ranks, progress stats, AI assistant, backup and more.
   Copyright (C) 2026 GymFi contributors. Licensed under **GPL-3.0-only**.
 - **GymMane by InlitX** (https://github.com/InlitX/GymMane) — exercise library,
-  exercise illustrations, body drawings, parts of the workout flow, and the
-  home and progress pages adapted for GymFi's Consistency page and progress
-  views. Copyright (C) 2026 InlitX. Licensed under **GPL-3.0-only** with an
-  additional attribution term.
+  exercise illustrations, body drawings, parts of the workout flow, the
+  Settings layout, and the home and progress pages adapted for GymFi's
+  Consistency page and progress views. Copyright (C) 2026 InlitX. Licensed
+  under **GPL-3.0-only** with an additional attribution term.
 
 GymFi is free software: you can redistribute it and/or modify it under the
 terms of the **GNU General Public License version 3 only (GPL-3.0-only)**.

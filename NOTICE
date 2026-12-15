@@ -5,7 +5,8 @@ Licensed under the GNU General Public License version 3 only (GPL-3.0-only).
 
 GymFi combines the original GymFi app with GymMane by InlitX.
 GymFi's Consistency page and progress views are adapted from GymMane 2.7.0's
-home and progress pages.
+home and progress pages. Parts of the Settings layout follow GymMane 2.7.0's
+profile and settings screens.
 GymMane: https://github.com/InlitX/GymMane
 Copyright (C) 2026 InlitX
 GymMane is licensed under the GNU General Public License version 3 only

@@ -5,8 +5,11 @@ lives, which services receive it, and how API keys are stored.
 
 ## API keys
 
-Keys are entered in **Settings → API keys**. They are never written to an
-`.env` file, `SharedPreferences`, the folder mirror, a backup, or a log line.
+Keys are entered in **Settings → API keys**. They are kept in the platform
+secure store (table below), never in `SharedPreferences`, the folder mirror or
+a log line. They are left out of every backup by default. A ZIP can include
+them as a separate plain-text `.env` file only when you choose **With API keys**
+and confirm the warning. That file is not encrypted.
 
 `SecureKeyVault` stores each key in the platform secure store:
 
@@ -20,7 +23,8 @@ The names are `gymfi.ai.gemini`, `gymfi.ai.groq`, `gymfi.food.usda` and
 is never used as a Groq key.
 
 A second install or a second device has a different secure store. Add the keys
-again after moving a backup. This is why keys are absent from every backup.
+again after moving a backup. This is why keys are absent from every normal
+backup.
 
 ## What is stored on this device
 
@@ -37,17 +41,21 @@ app sandbox and are removed when the app is uninstalled.
 
 ## Backups
 
-**Settings → Data → Export** writes one ZIP file:
+**Settings → Data → Export Full Vault** writes one ZIP file:
 
 - `backup.json` with settings, meals, workouts, weight history, recipes, vault
   foods, custom exercises, day summaries and AI chats.
 - `media/` with the profile photo, banner, progress photos and exercise demos.
 - `checksums.json` with a SHA-256 for each entry.
+- `.env` with API keys only when you explicitly choose **With API keys** and
+  confirm the plain-text warning. This file is not encrypted. Leave it out when
+  you share the ZIP.
 
-API keys are deliberately excluded. A restore validates the archive and
-checksums before it changes the vault, asks before replacing, and keeps a
-snapshot so the action can be undone. Merge adds the file to the current vault
-without overwriting it.
+API keys are left out by default. A restore validates the archive and checksums
+before it changes the vault, asks before replacing, and keeps a snapshot so the
+action can be undone. If the ZIP carries keys, a restore asks separately before
+putting them back in the secure store. Merge adds the backup to the current
+vault without overwriting it.
 
 ## Network destinations
 
@@ -57,13 +65,13 @@ The app only contacts a service when the feature that needs it is used.
 |---|---|---|
 | Gemini chat | `generativelanguage.googleapis.com` | prompt, chat context, tool schema; key in the request header |
 | Groq chat / speech | `api.groq.com` | prompt, chat context, tool schema or recorded audio; key in the request header |
-
-A greeting or training question sends today's calorie and protein totals, but not
-meal names. Today's meal names are included only when the message asks about
-food, the diary, a recipe or nutrition.
 | Web search (optional) | `freeserp.ai` | the search query |
 | Food search | USDA, Open Food Facts, Spoonacular | the food query |
 | Barcode | Open Food Facts, USDA, Spoonacular | the barcode |
+
+A greeting or training question sends today's calorie and protein totals, but
+not meal names. Today's meal names are included only when the message asks
+about food, the diary, a recipe or nutrition.
 
 No analytics, advertising or crash-reporting SDK is included.
 
@@ -78,6 +86,6 @@ The app does not ask for contacts, location, calendar or background tracking.
 ## Local checks
 
 `test/security_test.dart` checks that keys never appear in preferences or a
-backup, and that an old plaintext key is removed after it moves to the secure
-store. The app has no key logging path. `test/audit_r31_test.dart` checks the
-ZIP and JSON export/import paths, including checksums and media.
+normal backup, and that an old plaintext key is removed after it moves to the
+secure store. The app has no key logging path. `test/audit_r31_test.dart` checks
+the ZIP and JSON export/import paths, including checksums and media.

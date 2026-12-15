@@ -24,6 +24,14 @@ First public release of GymFi.
   GymMane 2.7.0, license notices and a compact open-source licenses button.
 - Self-host web build: `GymFi-v1.2.2-selfhost.zip` in the release assets.
 
+### Credits and docs
+- README opens with a hero banner and refreshed screenshots for Fuel, Train,
+  Ranks, Consistency, Progress and Private.
+- README expands the Consistency, Ranks and Stats sections.
+- CREDITS.md lists the GymMane parts used: exercises, artwork, workout flow,
+  Consistency page, Progress page, Settings layout and profile identity.
+- SELF-HOST.md is included in the repository and in the self-host ZIP.
+
 ### License
 - Released under GNU GPL-3.0-only. GymFi combines the original GymFi app with
   GymMane by InlitX. Based on GymMane by InlitX.

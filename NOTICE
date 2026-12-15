@@ -1,0 +1,29 @@
+GymFi
+Copyright (C) 2026 GymFi contributors
+
+This app is based on GymMane by InlitX.
+GymMane: https://github.com/InlitX/GymMane
+Copyright (C) 2026 InlitX
+GymMane is licensed under the GNU General Public License version 3 only
+(GPL-3.0-only), together with the additional attribution term in
+ADDITIONAL_TERMS.md.
+
+GymFi is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License version 3 only as published by the
+Free Software Foundation. GymFi is distributed in the hope that it will be
+useful, but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See LICENSE for the full
+license text.
+
+The following parts have their own licenses:
+
+- Exercise illustrations (assets/art/): Workout Guide by Bryl Lim, based on
+  Everkinetic pose artwork, and Open Exercise Art by Alex Mollard. Licensed
+  under CC BY-SA 4.0. See CREDITS.md for details and the changes made.
+- Fonts (assets/fonts/): Plus Jakarta Sans, by The Plus Jakarta Sans Project
+  Authors, under the SIL Open Font License 1.1. See assets/fonts/OFL.txt.
+- Flutter and Dart packages: their license notices are available inside the
+  app under Settings -> About -> Open-source licenses.
+
+The complete source code is in this repository. Anyone who receives a copy of
+the app must also be able to get its source code under the same license.

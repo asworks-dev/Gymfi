@@ -7,6 +7,7 @@
 - Added `assets/art/NOTICE.txt` with the CC BY-SA 4.0 attribution, links and changes for the exercise art.
 - Release builds use a private release key when `android/key.properties` is present; the published APKs were rebuilt with it.
 - Pinned the Gradle distribution checksum and added a Dependabot config for pub.
+- Made the history share card test use dates relative to today so it does not fail as the calendar moves on.
 
 ## 1.2.2 — build 5
 

@@ -16,7 +16,16 @@ import 'package:gymfi_flutter/widgets/share_cards.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+String _dayKey(DateTime d) {
+  final String month = d.month.toString().padLeft(2, '0');
+  final String day = d.day.toString().padLeft(2, '0');
+  return '${d.year}-$month-$day';
+}
+
 Future<AppState> _state() async {
+  final DateTime now = DateTime.now();
+  final String dayOne = _dayKey(now);
+  final String dayTwo = _dayKey(now.subtract(const Duration(days: 1)));
   SharedPreferences.setMockInitialValues(<String, Object>{});
   final AppState state = await AppState.bootstrap(vault: MemoryKeyVault());
   state.saveSettings(
@@ -25,7 +34,7 @@ Future<AppState> _state() async {
   state.workoutLogs = <WorkoutLog>[
     WorkoutLog(
       id: 'log-1',
-      date: '2026-12-12',
+      date: dayOne,
       dayId: 'push',
       dayTitle: 'Push',
       exercises: const <Exercise>[
@@ -46,8 +55,8 @@ Future<AppState> _state() async {
     ),
   ];
   state.daySummaries = <DaySummary>[
-    const DaySummary(
-      date: '2026-12-12',
+    DaySummary(
+      date: dayOne,
       calories: 1800,
       protein: 120,
       meals: <DaySummaryMeal>[
@@ -61,8 +70,8 @@ Future<AppState> _state() async {
       ],
       closedAt: 1,
     ),
-    const DaySummary(
-      date: '2026-12-11',
+    DaySummary(
+      date: dayTwo,
       calories: 0,
       protein: 0,
       meals: <DaySummaryMeal>[],
@@ -95,13 +104,11 @@ void main() {
     );
     await tester.pump();
 
-    expect(
-      find.byKey(const ValueKey<String>('history-summary-2026-12-12')),
-      findsOneWidget,
+    final Key summaryKey = ValueKey<String>(
+      'history-summary-${_dayKey(DateTime.now())}',
     );
-    await tester.tap(
-      find.byKey(const ValueKey<String>('history-summary-2026-12-12')),
-    );
+    expect(find.byKey(summaryKey), findsOneWidget);
+    await tester.tap(find.byKey(summaryKey));
     await tester.pumpAndSettle();
 
     expect(find.text('Rice bowl'.toUpperCase()), findsWidgets);

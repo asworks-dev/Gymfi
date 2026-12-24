@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Copyright holder set to AsWorks in NOTICE, CREDITS.md, SELF-HOST.md, README.md, the About screen and the Windows resources. Added a trademark and brand-use note.
+- Added a copyright and license header to every Dart, tools, Kotlin and Swift source file. Files adapted from GymMane now carry an adaptation notice.
+- Added `assets/art/NOTICE.txt` with the CC BY-SA 4.0 attribution, links and changes for the exercise art.
+- Release builds use a private release key when `android/key.properties` is present; the published APKs were rebuilt with it.
+- Pinned the Gradle distribution checksum and added a Dependabot config for pub.
+
 ## 1.2.2 — build 5
 
 First public release of GymFi.

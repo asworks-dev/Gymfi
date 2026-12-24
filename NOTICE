@@ -1,6 +1,6 @@
 GymFi
 Original GymFi app and Flutter code
-Copyright (C) 2026 GymFi contributors
+Copyright (C) 2026 AsWorks
 Licensed under the GNU General Public License version 3 only (GPL-3.0-only).
 
 GymFi combines the original GymFi app with GymMane by InlitX.
@@ -34,3 +34,16 @@ The following parts have their own licenses:
 
 The complete source code is in this repository. Anyone who receives a copy of
 the app must also be able to get its source code under the same license.
+
+## Trademark and brand use
+
+The name GymFi, the GymFi app icon, the icon glyphs in assets/glyphs/ and the
+tier medals in assets/medals/ identify this project. No trademark registration
+is claimed. This note is informational and does not change the license terms
+in LICENSE.
+
+Other product names and trademarks mentioned in this repository (for example
+GymMane, InlitX, Android, Flutter, Open Food Facts, USDA FoodData Central,
+Spoonacular, Gemini, Groq, Workout Guide, Everkinetic, Open Exercise Art and
+Plus Jakarta Sans) belong to their owners and are used only to describe the
+software or to give credit.

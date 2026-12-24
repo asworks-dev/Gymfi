@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:image_picker/image_picker.dart';

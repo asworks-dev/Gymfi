@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 /// The tools GymFi AI can call. One declaration is sent to Gemini and to Groq,
 /// so both providers see exactly the same abilities.
 ///

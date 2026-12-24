@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 import 'json_helpers.dart';
 
 /// A panel shown under an assistant message: a snapshot of what a tool found

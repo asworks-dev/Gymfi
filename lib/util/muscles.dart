@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 /// Muscle regions used by the body heat map.
 ///
 /// This port has free-text exercises instead of the reference catalogue, so the

@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 // Tolerant JSON coercion helpers. The original app persisted free-form JSON
 // in localStorage, so every reader must survive numbers stored as strings or
 // missing fields.

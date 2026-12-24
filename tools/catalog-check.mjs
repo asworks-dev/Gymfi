@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 // Verifies the shipped exercise library. Fails when the asset is missing,
 // short, malformed, or points at an animation file that is not bundled.
 //

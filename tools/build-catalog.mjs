@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 // Builds assets/data/exercises.json from GymMane 2.7.0's Dart catalog.
 //
 // The reference catalog is a const Dart list; importing it would drag in its

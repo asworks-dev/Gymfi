@@ -5,7 +5,7 @@
 GymFi is the original GymFi app, now extended with parts of GymMane by InlitX.
 
 - GymFi: https://github.com/asworks-dev/Gymfi
-- Original GymFi app and Flutter code: Copyright (C) 2026 GymFi contributors
+- Original GymFi app and Flutter code: Copyright (C) 2026 AsWorks
 - License: GNU GPL-3.0-only (see [LICENSE](LICENSE))
 
 The original GymFi app provides the food diary, training log, strength ranks,
@@ -96,4 +96,5 @@ License 1.1 (`assets/fonts/OFL.txt`).
 ## GymFi assets
 
 The GymFi app icon, the icon glyphs in `assets/glyphs/` and the tier medals
-in `assets/medals/` are part of GymFi.
+in `assets/medals/` are part of GymFi. The name and these brand assets are
+covered by the note in [NOTICE](NOTICE).

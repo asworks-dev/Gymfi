@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 import 'package:intl/intl.dart';
 
 /// `yyyy-MM-dd`, the storage key used for workout logs, weights and photos.

@@ -42,7 +42,7 @@ clipboard features to work fully.
 ## License and credits
 
 GymFi is free software under GNU GPL-3.0-only, with no warranty.
-Original GymFi app and Flutter code: Copyright (C) 2026 GymFi contributors.
+Original GymFi app and Flutter code: Copyright (C) 2026 AsWorks.
 
 GymFi combines the original GymFi app with GymMane by InlitX.
 **Based on GymMane by InlitX**

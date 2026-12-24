@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -75,7 +79,7 @@ class AboutScreen extends StatelessWidget {
                               'log, strength ranks, progress stats, AI '
                               'assistant, backup and the Flutter code.',
                           footer:
-                              'Copyright (C) 2026 GymFi contributors\n'
+                              'Copyright (C) 2026 AsWorks\n'
                               'GNU GPL-3.0-only',
                         ),
                         const SizedBox(height: 10),
@@ -133,8 +137,8 @@ class AboutScreen extends StatelessWidget {
                               'published by the Free Software Foundation. It '
                               'comes with no warranty.',
                           footer:
-                              'Original GymFi app: Copyright (C) 2026 GymFi '
-                              'contributors · GPL-3.0-only\n'
+                              'Original GymFi app: Copyright (C) 2026 AsWorks '
+                              '· GPL-3.0-only\n'
                               'GymMane parts: Copyright (C) 2026 InlitX · '
                               'GPL-3.0-only + attribution term\n'
                               'Based on GymMane by InlitX',
@@ -152,7 +156,7 @@ class AboutScreen extends StatelessWidget {
                                   '(build ${AppBackup.currentBuild})',
                               applicationLegalese:
                                   'Original GymFi app: Copyright (C) 2026 '
-                                  'GymFi contributors\n'
+                                  'AsWorks\n'
                                   'Based on GymMane by InlitX\n'
                                   'GNU GPL v3.0 only. No warranty.',
                               applicationIcon: Image.asset(

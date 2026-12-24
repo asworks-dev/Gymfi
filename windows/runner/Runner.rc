@@ -89,13 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "com.gymfi" "\0"
+            VALUE "CompanyName", "AsWorks" "\0"
             VALUE "FileDescription", "gymfi_flutter" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "gymfi_flutter" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 com.gymfi. All rights reserved." "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only." "\0"
             VALUE "OriginalFilename", "gymfi_flutter.exe" "\0"
-            VALUE "ProductName", "gymfi_flutter" "\0"
+            VALUE "ProductName", "GymFi" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

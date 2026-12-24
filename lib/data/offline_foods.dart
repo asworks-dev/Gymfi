@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 import '../models/food_result.dart';
 
 /// A small, fixed pack of common foods. Search uses it when every online source

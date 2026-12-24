@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 /// True in a browser build, where media is kept in local storage.
 const bool isWebBuild = bool.fromEnvironment('dart.library.js_interop');
 

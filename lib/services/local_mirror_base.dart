@@ -1,3 +1,7 @@
+// GymFi - nutrition and training tracker.
+// Copyright (C) 2026 AsWorks. Licensed under GPL-3.0-only.
+// See LICENSE and NOTICE for details.
+
 /// A second, file-based copy of the local vault.
 ///
 /// The preferences/cache layer is fast. This layer is the durable folder copy

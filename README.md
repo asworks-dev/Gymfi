@@ -160,6 +160,11 @@ To build one APK per CPU type instead:
 flutter build apk --release --split-per-abi
 ```
 
+Published release APKs are signed with the project's private release key. The
+key is not in the repository: add `android/key.properties` and your own
+keystore to sign a release build. Without `key.properties`, a local release
+build falls back to the debug signing key and is for testing only.
+
 Other checks that do not need Flutter:
 
 ```shell
@@ -205,7 +210,7 @@ GymFi is the original GymFi app, extended with parts of GymMane by InlitX:
 
 - **Original GymFi app and Flutter code** — food diary, training log,
   strength ranks, progress stats, AI assistant, backup and more.
-  Copyright (C) 2026 GymFi contributors. Licensed under **GPL-3.0-only**.
+  Copyright (C) 2026 AsWorks. Licensed under **GPL-3.0-only**.
 - **GymMane by InlitX** (https://github.com/InlitX/GymMane) — exercise library,
   exercise illustrations, body drawings, parts of the workout flow, the
   Settings layout, and the home and progress pages adapted for GymFi's

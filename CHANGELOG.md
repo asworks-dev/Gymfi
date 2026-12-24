@@ -8,6 +8,7 @@
 - Release builds use a private release key when `android/key.properties` is present; the published APKs were rebuilt with it.
 - Pinned the Gradle distribution checksum and added a Dependabot config for pub.
 - Made the history share card test use dates relative to today so it does not fail as the calendar moves on.
+- Turned off routine Dependabot version-update pull requests (limit 0); Dependabot alerts and security updates stay on.
 
 ## 1.2.2 — build 5
 

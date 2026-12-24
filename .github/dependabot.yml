@@ -4,4 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 5
+    # Keep Dependabot alerts and security updates on (repository settings),
+    # but do not open routine version-update pull requests or branches.
+    open-pull-requests-limit: 0
